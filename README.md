@@ -53,7 +53,8 @@ App 已經過 Apple 公證，可以直接打開，不需要到「隱私權與安
 | 系統音訊錄製 | 播放音樂時的即時音波（只分析音量，不錄音、不儲存） |
 | 自動化 | 控制 Spotify / Apple Music 的進度與音量 |
 
-所有資料都只存在你的 Mac 上（`~/Library/Application Support/Eaves`），不會上傳。
+你的檔案、剪貼簿和行程只存在你的 Mac 上（`~/Library/Application Support/Eaves`）。
+查詢天氣、歌詞等功能會連線到外部服務，詳見[隱私權政策](PRIVACY.md)。
 App 異常結束時會詢問是否回報，由你決定要不要開啟 GitHub 回報頁。
 
 ## 🐛 問題回報
