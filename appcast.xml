@@ -3,6 +3,14 @@
   <channel>
     <title>Eaves</title>
     <item>
+      <title>1.1</title>
+      <pubDate>Thu, 24 Dec 2026 01:49:38 GMT</pubDate>
+      <sparkle:version>202612240946</sparkle:version>
+      <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/T5A111/Eaves/releases/download/v1.1/Eaves-1.1.zip" sparkle:edSignature="jGPakmVGFrDm7fzyp6WlaIyJXBVgYtfVc1KH5HmoR+2n3ec06b28sSEA8aLz9IzzMNKGvO+24QAQIEM3pyPCDg==" length="5117089" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>1.0</title>
       <pubDate>Sat, 07 Nov 2026 02:39:00 GMT</pubDate>
       <sparkle:version>202611071034</sparkle:version>
