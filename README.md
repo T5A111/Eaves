@@ -5,6 +5,8 @@
 把 MacBook 的瀏海變成好用的工具列：暫存檔案、剪貼簿、媒體控制、系統資訊、天氣、行事曆、計時器，
 滑鼠移到瀏海或點一下就展開。基於 [NotchDrop](https://github.com/Lakr233/NotchDrop) 打造。
 
+![Eaves 的媒體播放、暫存櫃、天氣、系統資訊與行事曆分頁](preview.png)
+
 ![macOS](https://img.shields.io/badge/macOS-14.0+-blue)
 ![Version](https://img.shields.io/github/v/release/T5A111/Eaves?label=Version&color=green)
 ![License](https://img.shields.io/badge/License-MIT-green)
